@@ -1,3 +1,5 @@
+# Sculkie
+![](https://cdn.discordapp.com/attachments/237094069874982913/1289886523776438303/sculkie.gif?ex=66fa73f0&is=66f92270&hm=371a21f9357b3588d700a7b1e02c0a5eec2d34e84f8e6b9ff7d37339bdeec3a4&)<br>
 The first in the 3 stage evolution.
 
 
@@ -59,3 +61,11 @@ Tutor | pursuit<br>
 Tutor | detect<br>
 Tutor | destinybond<br>
 </details>
+
+# Shriekumo
+![](https://cdn.discordapp.com/attachments/237094069874982913/1289886524212772916/shriekumo.gif?ex=66fa73f0&is=66f92270&hm=b4eca28e100e2cc5501888c87262e2ea896d54a2e340d1a7d9bc6d6ac65e1a5d&)<br>
+The second in the 3 stage evolution.
+
+# Echolossus
+![](https://cdn.discordapp.com/attachments/237094069874982913/1289886524640595988/echolossus_2.gif?ex=66fa73f0&is=66f92270&hm=8d35b6c687971ca52006c6bebd5b9c403a2712fd15df2a22f50e57ec79ebc04e&)<br>
+The last in the 3 stage evolution.
