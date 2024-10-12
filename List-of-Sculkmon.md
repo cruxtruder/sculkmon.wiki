@@ -66,7 +66,7 @@ Tutor | destinybond<br>
 ***
 
 # Shriekumo <img align="center" width="40" height="40" src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Pok%C3%A9mon_Poison_Type_Icon.svg/1200px-Pok%C3%A9mon_Poison_Type_Icon.svg.png"><img align="center" width="40" height="40" src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Pok%C3%A9mon_Psychic_Type_Icon.svg/1024px-Pok%C3%A9mon_Psychic_Type_Icon.svg.png">
-<img align="right" width="100" height="100" src="https://media.discordapp.net/attachments/237094069874982913/1289887750295781376/ezgif-2-da46b7b9ff.gif?ex=66fa7514&is=66f92394&hm=6cf97a653ef20b431a33a40426334c493d4df1dc745c8173f324d29ee8ba9f50&=">
+<img align="right" width="100" height="100" src="https://media.discordapp.net/attachments/237094069874982913/1289887750295781376/ezgif-2-da46b7b9ff.gif?ex=670aefd4&is=67099e54&hm=0b409c1dee00aa24dcea02b728774fe3e60d50476523c7507f6bda9d893a6505&=">
 The second in the 3 stage evolution.<br>
 Found uncommonly in Ancient Cities within Deep Dark biomes.<br><br>
 
@@ -152,7 +152,7 @@ Tutor | destinybond<br>
 ***
 
 # Echolossus <img align="center" width="40" height="40" src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Pok%C3%A9mon_Poison_Type_Icon.svg/1200px-Pok%C3%A9mon_Poison_Type_Icon.svg.png"><img align="center" width="40" height="40" src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Pok%C3%A9mon_Rock_Type_Icon.svg/2048px-Pok%C3%A9mon_Rock_Type_Icon.svg.png">
-<img align="right" width="100" height="100" src="https://media.discordapp.net/attachments/237094069874982913/1289887749188354149/ezgif-2-b42ebdfd41.gif?ex=66fa7514&is=66f92394&hm=f04109c71aa739e8145721089b57b8eec1b611cce5803c4d386541fe34160a9f&=">
+<img align="right" width="100" height="100" src="https://media.discordapp.net/attachments/237094069874982913/1289887749188354149/ezgif-2-b42ebdfd41.gif?ex=670aefd4&is=67099e54&hm=437fed7cf84738c771cd42cae7d95b6f9703d5edf87c94aaa6d4351862175053&=">
 The last in the 3 stage evolution.<br>
 Found uncommonly in Ancient Cities within Deep Dark biomes.<br><br>
 
