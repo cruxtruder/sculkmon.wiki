@@ -1,5 +1,5 @@
 # Sculkie <img align="center" width="40" height="40" src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Pok%C3%A9mon_Poison_Type_Icon.svg/1200px-Pok%C3%A9mon_Poison_Type_Icon.svg.png"><img align="center" width="40" height="40" src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Pok%C3%A9mon_Psychic_Type_Icon.svg/1024px-Pok%C3%A9mon_Psychic_Type_Icon.svg.png">
-<img align="right" width="100" height="100" src="https://media.discordapp.net/attachments/237094069874982913/1289887749637148672/ezgif-2-cfc9a00f5d.gif?ex=66fa7514&is=66f92394&hm=8682e9c871c115dabce9e22ecd93c41cfaf471f8217e70e4d1cdeb11b04144e5&=">
+<img align="right" width="100" height="100" src="https://media.discordapp.net/attachments/237094069874982913/1289887749637148672/ezgif-2-cfc9a00f5d.gif?ex=670aefd4&is=67099e54&hm=2ef80a75f12921b83c254b70c386316e3d02a31ab5ca123c39ce81268efb2d02&=">
 The first in the 3 stage evolution.<br>
 Found uncommonly in Ancient Cities within Deep Dark biomes.<br><br>
 
