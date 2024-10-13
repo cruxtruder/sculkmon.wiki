@@ -1,5 +1,5 @@
 # Sculkie <img align="center" width="40" height="40" src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Pok%C3%A9mon_Poison_Type_Icon.svg/1200px-Pok%C3%A9mon_Poison_Type_Icon.svg.png"><img align="center" width="40" height="40" src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Pok%C3%A9mon_Psychic_Type_Icon.svg/1024px-Pok%C3%A9mon_Psychic_Type_Icon.svg.png">
-<img align="right" width="100" height="100" src="https://media.discordapp.net/attachments/237094069874982913/1289887749637148672/ezgif-2-cfc9a00f5d.gif?ex=670aefd4&is=67099e54&hm=2ef80a75f12921b83c254b70c386316e3d02a31ab5ca123c39ce81268efb2d02&=">
+<img align="right" width="100" height="100" src="https://github.com/cruxtruder/sculkmon/blob/main/ezgif-2-cfc9a00f5d.gif?raw=true">
 The first in the 3 stage evolution.<br>
 Found uncommonly in Ancient Cities within Deep Dark biomes.<br><br>
 
@@ -66,7 +66,7 @@ Tutor | destinybond<br>
 ***
 
 # Shriekumo <img align="center" width="40" height="40" src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Pok%C3%A9mon_Poison_Type_Icon.svg/1200px-Pok%C3%A9mon_Poison_Type_Icon.svg.png"><img align="center" width="40" height="40" src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Pok%C3%A9mon_Psychic_Type_Icon.svg/1024px-Pok%C3%A9mon_Psychic_Type_Icon.svg.png">
-<img align="right" width="100" height="100" src="https://media.discordapp.net/attachments/237094069874982913/1289887750295781376/ezgif-2-da46b7b9ff.gif?ex=670aefd4&is=67099e54&hm=0b409c1dee00aa24dcea02b728774fe3e60d50476523c7507f6bda9d893a6505&=">
+<img align="right" width="100" height="100" src="https://github.com/cruxtruder/sculkmon/blob/main/ezgif-2-da46b7b9ff.gif?raw=true">
 The second in the 3 stage evolution.<br>
 Found uncommonly in Ancient Cities within Deep Dark biomes.<br><br>
 
@@ -152,7 +152,7 @@ Tutor | destinybond<br>
 ***
 
 # Echolossus <img align="center" width="40" height="40" src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Pok%C3%A9mon_Poison_Type_Icon.svg/1200px-Pok%C3%A9mon_Poison_Type_Icon.svg.png"><img align="center" width="40" height="40" src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Pok%C3%A9mon_Rock_Type_Icon.svg/2048px-Pok%C3%A9mon_Rock_Type_Icon.svg.png">
-<img align="right" width="100" height="100" src="https://media.discordapp.net/attachments/237094069874982913/1289887749188354149/ezgif-2-b42ebdfd41.gif?ex=670aefd4&is=67099e54&hm=437fed7cf84738c771cd42cae7d95b6f9703d5edf87c94aaa6d4351862175053&=">
+<img align="right" width="100" height="100" src="https://github.com/cruxtruder/sculkmon/blob/main/ezgif-2-b42ebdfd41.gif?raw=true">
 The last in the 3 stage evolution.<br>
 Found uncommonly in Ancient Cities within Deep Dark biomes.<br><br>
 
