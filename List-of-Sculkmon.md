@@ -70,9 +70,12 @@ Tutor | destinybond<br>
 The second in the 3 stage evolution.<br>
 Found uncommonly in Ancient Cities within Deep Dark biomes.<br><br>
 
-### Evolution Requirements:<br>
+<details>
+<summary><b>Evolution Requirements</b></summary>
+<br>
 * Level: 25<br>
-* Move: Psychic Noise
+* Move: Psychic Noise</spoiler>
+</details>
 
 <details>
 <summary><b>Movepool</b></summary>
@@ -159,9 +162,12 @@ Tutor | destinybond<br>
 The last in the 3 stage evolution.<br>
 Found uncommonly in Ancient Cities within Deep Dark biomes.<br><br>
 
-### Evolution Requirements:<br>
+<details>
+<summary><b>Evolution Requirements</b></summary>
+<br>
 * Level: 50<br>
 * Use Sculk Catalyst on Shriekumo
+</details>
 
 <details>
 <summary><b>Movepool</b></summary>
